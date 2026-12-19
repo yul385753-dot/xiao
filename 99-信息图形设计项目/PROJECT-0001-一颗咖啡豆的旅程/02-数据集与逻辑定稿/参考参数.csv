@@ -2,12 +2,15 @@
 P01,G01,定植至首次结果,3,年,约下限,受品种影响,S1,How is coffee grown?,主图
 P02,G01,定植至首次结果,4,年,约上限,受品种影响,S1,How is coffee grown?,主图
 P03,G02,单果种子数,2,粒,常见值,多数咖啡果且存在单粒例外,S2,Inside the coffee cherry,主图
-P04,W02,发酵去胶时长,12,小时,范围下限,NCA 所述水槽发酵示例,S3,Fermentation and Drying,备查
-P05,W02,发酵去胶时长,48,小时,范围上限,NCA 所述水槽发酵示例,S3,Fermentation and Drying,备查
+P04,W02,发酵去胶时长,12,小时,范围下限,NCA 所述水槽发酵示例,S3,Fermentation and Drying,主图
+P05,W02,发酵去胶时长,48,小时,范围上限,NCA 所述水槽发酵示例,S3,Fermentation and Drying,主图
 P06,R03,每克粉的注水质量,13,克水每克粉,范围下限,手冲建议,S5,Coffee-to-water ratio,例算依据
 P07,R03,每克粉的注水质量,16,克水每克粉,范围上限,手冲建议,S5,Coffee-to-water ratio,例算依据
-P08,R03,冲煮水温,93,摄氏度,中心值,手冲建议,S5,Brewing temperature,备查
-P09,R03,水温允许偏差的绝对值,3,摄氏度,正负偏差,手冲建议,S5,Brewing temperature,备查
-P10,R03,粉水接触时间,2,分钟,范围下限,手冲建议,S5,Brewing time,备查
-P11,R03,粉水接触时间,4,分钟,范围上限,手冲建议,S5,Brewing time,备查
+P08,R03,冲煮水温,93,摄氏度,中心值,手冲建议,S5,Brewing temperature,主图
+P09,R03,水温允许偏差的绝对值,3,摄氏度,正负偏差,手冲建议,S5,Brewing temperature,主图
+P10,R03,粉水接触时间,2,分钟,范围下限,手冲建议,S5,Brewing time,主图
+P11,R03,粉水接触时间,4,分钟,范围上限,手冲建议,S5,Brewing time,主图
 P12,R03,示例咖啡粉质量,15,克,演示值,借用闷蒸举例中的粉量,S5,Step-by-step guide,例算依据
+P13,G03,分批选摘回访间隔,8,天,示例下限,NCA 所述分批选摘,S1,Selectively Picked,主图
+P14,G03,分批选摘回访间隔,10,天,示例上限,NCA 所述分批选摘,S1,Selectively Picked,主图
+P15,R03,闷蒸注水倍率,2,克水每克粉,演示值,闷蒸阶段用水计入总量,S5,Step-by-step guide,例算依据
