@@ -1,25 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="2400" viewBox="0 0 1440 2400"><title>一颗咖啡豆的旅程 · 低保真线框 v1</title>
-<g id="guide" inkscape:groupmode="layer" inkscape:label="guide">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1440" height="2400" viewBox="0 0 1440 2400"><title>一颗咖啡豆的旅程 · C 曲线旅程 · 低保真线框 V2</title>
+<g id="paper" inkscape:groupmode="layer" inkscape:label="paper">
 <rect x="0" y="0" width="1440" height="2400" rx="0" fill="#FFFFFF" stroke="none" stroke-width="0"/>
-<rect x="0" y="824" width="1440" height="716" rx="0" fill="#F2F2F2" stroke="none" stroke-width="0"/>
-<path d="M51 115L51 2230" stroke="#B5B5B5" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="51" cy="121" rx="23" ry="23" fill="#202020" stroke="#202020" stroke-width="0"/>
-<text x="51" y="131" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">1</text>
-<ellipse cx="51" cy="896" rx="23" ry="23" fill="#202020" stroke="#202020" stroke-width="0"/>
-<text x="51" y="906" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">2</text>
-<ellipse cx="51" cy="1984" rx="23" ry="23" fill="#202020" stroke="#202020" stroke-width="0"/>
-<text x="51" y="1994" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">3</text>
-<path d="M112 260L1360 260" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112 1908L1360 1908" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M112 2276L1360 2276" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 879 C439 978 1031 821 1440 914 L1440 1522 C899 1468 459 1637 0 1518 Z" stroke="none" stroke-width="0" fill="#F5F5F5" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <g id="title" inkscape:groupmode="layer" inkscape:label="title">
-<text x="112" y="59" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="4" fill="#535353">FROM TREE TO CUP</text>
-<text x="1360" y="59" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="end" letter-spacing="0" fill="#535353">信息图形设计    /    低保真线框    V1</text>
-<text x="107" y="164" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="91" font-weight="700" text-anchor="start" letter-spacing="2" fill="#202020">一颗咖啡豆的旅程</text>
-<text x="112" y="226" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="34" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">从枝头到杯中，一粒种子经历了什么？</text>
-<g transform="translate(1185 168) rotate(-12) scale(.82)">
-<path d="M-142 15Q-62 -3 148 -6" stroke="#202020" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="78" y="63" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="4" fill="#535353">FROM TREE TO CUP</text>
+<text x="1355" y="63" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="500" text-anchor="end" letter-spacing="0" fill="#535353">曲线旅程    /    低保真线框    V2</text>
+<text x="72" y="163" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="94" font-weight="700" text-anchor="start" letter-spacing="2" fill="#202020">一颗咖啡豆的旅程</text>
+<text x="78" y="223" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="32" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">从枝头到杯中，一粒种子经历了什么？</text>
+<g transform="translate(1131 171) rotate(-12) scale(1.01)">
+<path d="M-181 15Q-62 -3 190 -6" stroke="#202020" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <g transform="translate(-4 -4) rotate(-138) scale(0.94)">
 <path d="M0 0Q12 -24 34 -22 C64 -28 76 -8 98 0 Q80 3 62 16 Q24 31 0 0Z" stroke="#202020" stroke-width="2.7" fill="#D7D7D7" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M0 0Q44 -6 88 0" stroke="#202020" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -75,9 +65,30 @@
 </g>
 </g>
 </g>
-<g id="01-growth" inkscape:groupmode="layer" inkscape:label="01-growth">
-<text x="112" y="329" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0" fill="#535353">01</text>
-<text x="169" y="329" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">生长</text>
+<g id="route" inkscape:groupmode="layer" inkscape:label="route">
+<path d="M118 352 C348 235 636 246 855 337 C1000 226 1362 218 1362 518 C1362 942 719 698 500 648 C276 597 76 666 76 835 Q76 965 208 965" stroke="#E3E3E3" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M118 352 C348 235 636 246 855 337 C1000 226 1362 218 1362 518 C1362 942 719 698 500 648 C276 597 76 666 76 835 Q76 965 208 965" stroke="#777777" stroke-width="2.6" fill="none" stroke-dasharray="3 10" stroke-linecap="round"/>
+<g transform="translate(473 271) rotate(-3)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1257 308) rotate(34)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(947 764) rotate(191)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(98 745) rotate(121)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="growth" inkscape:groupmode="layer" inkscape:label="growth">
+<ellipse cx="118" cy="352" rx="39" ry="39" fill="#202020" stroke="#FFFFFF" stroke-width="6"/>
+<text x="118" y="363" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">01</text>
+<text x="175" y="366" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">生长</text>
+<text x="88" y="464" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="54" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">约 3–4 年</text>
+<text x="88" y="518" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">从树苗移栽到第一次结果，</text>
+<text x="88" y="557" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">具体时间随品种而变。</text>
+<g transform="translate(588 568) scale(1.07) translate(-306 -605)">
 <g transform="translate(306 605)">
 <path d="M0 0 Q12 -73 -6 -173 M4 -39 Q-14 -80 -76 -104 M5 -78 Q43 -121 83 -128 M-1 -130 L-50 -162 M-4 -154 L27 -194" stroke="#202020" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <g transform="translate(-6 -168) rotate(-122) scale(0.61)">
@@ -188,16 +199,14 @@
 <path d="M-102 0L100 0" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-59 10L58 10" stroke="#909090" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="312" y="686" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="48" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">约 3–4 年</text>
-<text x="312" y="739" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">从树苗移栽到第一次结果，</text>
-<text x="312" y="777" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">具体时间随品种而变。</text>
 </g>
-<g id="02-anatomy" inkscape:groupmode="layer" inkscape:label="02-anatomy">
-<path d="M524 302L524 771" stroke="#D7D7D7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M948 302L948 771" stroke="#D7D7D7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="557" y="329" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0" fill="#535353">02</text>
-<text x="614" y="329" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">果实</text>
-<g transform="translate(719 489) scale(0.99)">
+</g>
+<g id="inside-the-cherry" inkscape:groupmode="layer" inkscape:label="inside-the-cherry">
+<ellipse cx="855" cy="337" rx="39" ry="39" fill="#202020" stroke="#FFFFFF" stroke-width="6"/>
+<text x="855" y="348" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">02</text>
+<text x="914" y="351" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">果实</text>
+<text x="1030" y="349" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">通常有 2 粒种子</text>
+<g transform="translate(1060 504) scale(1)">
 <ellipse cx="0" cy="0" rx="113" ry="122" fill="#535353" stroke="#202020" stroke-width="3.3"/>
 <ellipse cx="0" cy="0" rx="102" ry="110" fill="#D7D7D7" stroke="#202020" stroke-width="2.5"/>
 <ellipse cx="0" cy="0" rx="85" ry="87" fill="#909090" stroke="#202020" stroke-width="2"/>
@@ -212,28 +221,29 @@
 <path d="M17 -18 Q33 -7 23 13 Q21 21 25 31" stroke="#202020" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g>
-<path d="M665 388L613 380h-7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="665" cy="388" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="602" y="388" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0" fill="#202020">果皮</text>
-<path d="M629 466L589 453h-7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="629" cy="466" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="578" y="461" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0" fill="#202020">果肉</text>
-<path d="M665 502L603 566h-7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="665" cy="502" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="592" y="574" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0" fill="#202020">种子</text>
-<path d="M780 435L846 414h7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="780" cy="435" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="857" y="422" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">果胶</text>
-<path d="M781 525L846 559h7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="781" cy="525" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="857" y="567" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">羊皮层</text>
-<text x="736" y="686" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">通常有 2 粒种子</text>
-<text x="736" y="739" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">种子就是咖啡豆。羊皮层包着</text>
-<text x="736" y="777" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">种子，黏滑的果胶附在壳外。</text>
+<path d="M1006 402L935 397h-7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1006" cy="402" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="924" y="405" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0" fill="#202020">果皮</text>
+<path d="M970 481L913 468h-7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="970" cy="481" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="902" y="476" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0" fill="#202020">果肉</text>
+<path d="M1006 517L926 583h-7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1006" cy="517" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="915" y="591" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="end" letter-spacing="0" fill="#202020">种子</text>
+<path d="M1121 450L1196 425h7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1121" cy="450" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="1207" y="433" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">果胶</text>
+<path d="M1122 540L1196 571h7" stroke="#202020" stroke-width="2.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1122" cy="540" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="1207" y="579" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">羊皮层</text>
+<text x="1044" y="671" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">种子就是咖啡豆。羊皮层包着种子，</text>
+<text x="1044" y="706" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">黏滑的果胶附在壳外。</text>
 </g>
-<g id="03-harvest" inkscape:groupmode="layer" inkscape:label="03-harvest">
-<text x="981" y="329" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0" fill="#535353">03</text>
-<text x="1038" y="329" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">采摘</text>
+<g id="picked" inkscape:groupmode="layer" inkscape:label="picked">
+<ellipse cx="500" cy="648" rx="39" ry="39" fill="#202020" stroke="#FFFFFF" stroke-width="6"/>
+<text x="500" y="659" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">03</text>
+<text x="450" y="762" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">采摘</text>
+<g transform="translate(272 825) scale(.84) translate(-1160 -509)">
 <g transform="translate(1160 509)">
 <path d="M-108 -75Q-43 -159 53 -101L77 -73" stroke="#202020" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <g transform="translate(-51 -116) rotate(-169) scale(0.83)">
@@ -337,32 +347,37 @@
 </g>
 <rect x="-126" y="11" width="252" height="14" rx="6" fill="#FFFFFF" stroke="#202020" stroke-width="3"/>
 </g>
-<text x="1160" y="686" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">鲜果离开枝头</text>
-<text x="1160" y="739" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">手摘或机采后要尽快处理。</text>
-<text x="1160" y="777" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">先去果肉，还是整颗晒干？</text>
 </g>
-<g id="04-three-routes" inkscape:groupmode="layer" inkscape:label="04-three-routes">
-<text x="112" y="904" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0" fill="#535353">04</text>
-<text x="169" y="904" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">处理</text>
-<text x="303" y="904" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="48" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">干燥时，种子外面还包着什么？</text>
-<text x="112" y="959" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">从鲜果出发，沿任意一条路线读到生豆。</text>
-<path d="M312 1017L312 1050" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="312" cy="1050" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<path d="M312 1361L312 1394" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="312" cy="1361" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<path d="M736 1017L736 1050" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="736" cy="1050" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<path d="M736 1361L736 1394" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="736" cy="1361" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<path d="M1160 1017L1160 1050" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="1160" cy="1050" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<path d="M1160 1361L1160 1394" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="1160" cy="1361" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<path d="M312 1017L1160 1017" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="674" y="991" width="124" height="51" rx="25" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="736" y="1026" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">鲜果</text>
-<text x="312" y="1099" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">日晒</text>
-<g transform="translate(312 1189) scale(0.59)">
+<text x="451" y="818" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">手摘或机采后，鲜果要尽快处理。</text>
+<text x="451" y="856" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">先去果肉，还是整颗晒干？</text>
+</g>
+<g id="branch" inkscape:groupmode="layer" inkscape:label="branch">
+<path d="M208 965 Q127 1063 408 1037 Q479 1030 536 1050 Q588 1065 661 1077" stroke="#E3E3E3" stroke-width="18" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M208 965 Q127 1063 408 1037 Q479 1030 536 1050 Q588 1065 661 1077" stroke="#777777" stroke-width="2.6" fill="none" stroke-dasharray="3 10" stroke-linecap="round"/>
+<g transform="translate(359 1040) rotate(-3)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<ellipse cx="208" cy="965" rx="39" ry="39" fill="#202020" stroke="#FFFFFF" stroke-width="6"/>
+<text x="208" y="976" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">04</text>
+<text x="270" y="979" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">处理</text>
+<text x="399" y="979" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="46" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">干燥时，种子外面还包着什么？</text>
+<text x="795" y="1026" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">从鲜果出发，沿任一条路线读到生豆。</text>
+<path d="M720 1077 C570 1077 281 1070 281 1127" stroke="#535353" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M281 1403 C281 1482 600 1453 720 1453" stroke="#535353" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="281" cy="1127" rx="6" ry="6" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="281" cy="1403" rx="6" ry="6" fill="#202020" stroke="none" stroke-width="0"/>
+<path d="M720 1077L720 1127" stroke="#535353" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720 1403L720 1453" stroke="#535353" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="720" cy="1127" rx="6" ry="6" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="720" cy="1403" rx="6" ry="6" fill="#202020" stroke="none" stroke-width="0"/>
+<path d="M720 1077 C870 1077 1159 1070 1159 1127" stroke="#535353" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1159 1403 C1159 1482 840 1453 720 1453" stroke="#535353" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1159" cy="1127" rx="6" ry="6" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="1159" cy="1403" rx="6" ry="6" fill="#202020" stroke="none" stroke-width="0"/>
+<rect x="652" y="1053" width="136" height="48" rx="24" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="720" y="1087" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">鲜果</text>
+<text x="281" y="1174" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">日晒</text>
+<g transform="translate(281 1257) scale(0.55)">
 <ellipse cx="0" cy="0" rx="113" ry="122" fill="#535353" stroke="#202020" stroke-width="3.3"/>
 <ellipse cx="0" cy="0" rx="102" ry="110" fill="#D7D7D7" stroke="#202020" stroke-width="2.5"/>
 <ellipse cx="0" cy="0" rx="85" ry="87" fill="#909090" stroke="#202020" stroke-width="2"/>
@@ -377,10 +392,10 @@
 <path d="M17 -18 Q33 -7 23 13 Q21 21 25 31" stroke="#202020" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g>
-<text x="312" y="1300" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">整颗鲜果摊开晾晒</text>
-<text x="312" y="1340" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">保留果皮和果肉等外层</text>
-<text x="736" y="1099" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">水洗</text>
-<g transform="translate(736 1189) scale(0.59)">
+<text x="281" y="1349" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">整颗鲜果摊开晾晒</text>
+<text x="281" y="1383" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">保留果皮和果肉等外层</text>
+<text x="720" y="1174" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">水洗</text>
+<g transform="translate(720 1257) scale(0.55)">
 <g transform="scale(1 1)">
 <path d="M2 -62 C28 -93 76 -58 76 0 C76 60 30 91 2 62 Q-1 0 2 -62Z" stroke="#202020" stroke-width="3" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M11 -56 C36 -77 66 -44 66 0 C66 44 36 77 11 56 Q8 0 11 -56Z" stroke="#202020" stroke-width="2.7" fill="#B3B3B3" stroke-linecap="round" stroke-linejoin="round"/>
@@ -392,10 +407,10 @@
 <path d="M17 -18 Q33 -7 23 13 Q21 21 25 31" stroke="#202020" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g>
-<text x="736" y="1300" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">去皮去肉，发酵后洗去果胶</text>
-<text x="736" y="1340" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">保留羊皮层</text>
-<text x="1160" y="1099" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">蜜处理</text>
-<g transform="translate(1160 1189) scale(0.59)">
+<text x="720" y="1349" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">去皮去肉，发酵后洗去果胶</text>
+<text x="720" y="1383" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">保留羊皮层</text>
+<text x="1159" y="1174" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="36" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">蜜处理</text>
+<g transform="translate(1159 1257) scale(0.55)">
 <ellipse cx="0" cy="0" rx="85" ry="87" fill="#909090" stroke="#202020" stroke-width="2"/>
 <g transform="scale(1 1)">
 <path d="M2 -62 C28 -93 76 -58 76 0 C76 60 30 91 2 62 Q-1 0 2 -62Z" stroke="#202020" stroke-width="3" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
@@ -408,41 +423,59 @@
 <path d="M17 -18 Q33 -7 23 13 Q21 21 25 31" stroke="#202020" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 </g>
-<text x="1160" y="1300" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">去皮去肉，保留部分或全部果胶</text>
-<text x="1160" y="1340" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">羊皮层外还带着果胶</text>
-<path d="M312 1394L1160 1394" stroke="#535353" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<rect x="558" y="1368" width="356" height="55" rx="27" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="736" y="1405" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">干燥、脱壳后得到生豆</text>
-<text x="736" y="1500" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">水洗豆也能晒太阳。区分处理法，先看干燥前去掉了哪几层。</text>
+<text x="1159" y="1349" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">去皮去肉，保留部分或全部果胶</text>
+<text x="1159" y="1383" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">羊皮层外还带着果胶</text>
 </g>
-<g id="05-roast" inkscape:groupmode="layer" inkscape:label="05-roast">
-<text x="112" y="1615" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0" fill="#535353">05</text>
-<text x="169" y="1615" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">烘焙</text>
-<text x="112" y="1669" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">生豆受热变褐，逐渐散发咖啡香。</text>
-<text x="112" y="1706" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">烘到想要的程度后迅速冷却。</text>
-<g transform="translate(209 1784) rotate(24) scale(1.06)">
+<g id="route-to-cup" inkscape:groupmode="layer" inkscape:label="route-to-cup">
+<path d="M720 1453 C933 1569 1327 1443 1351 1669 C1389 2029 864 1985 755 1754 C667 1572 502 1540 351 1617 C190 1707 40 1820 106 1951 Q121 1985 178 1995" stroke="#E3E3E3" stroke-width="26" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M720 1453 C933 1569 1327 1443 1351 1669 C1389 2029 864 1985 755 1754 C667 1572 502 1540 351 1617 C190 1707 40 1820 106 1951 Q121 1985 178 1995" stroke="#777777" stroke-width="2.6" fill="none" stroke-dasharray="3 10" stroke-linecap="round"/>
+<g transform="translate(1247 1548) rotate(24)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1073 1938) rotate(190)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(637 1613) rotate(215)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(100 1845) rotate(111)">
+<path d="M-6 -8 L4 0 L-6 8" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="green-bean" inkscape:groupmode="layer" inkscape:label="green-bean">
+<rect x="543" y="1425" width="354" height="56" rx="28" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="720" y="1463" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">干燥、脱壳后得到生豆</text>
+<text x="82" y="1527" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">水洗豆也能晒太阳。区分处理法，先看干燥前去掉了哪几层。</text>
+</g>
+<g id="roast" inkscape:groupmode="layer" inkscape:label="roast">
+<ellipse cx="918" cy="1512" rx="39" ry="39" fill="#202020" stroke="#FFFFFF" stroke-width="6"/>
+<text x="918" y="1523" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">05</text>
+<text x="886" y="1612" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">烘焙</text>
+<text x="886" y="1667" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">生豆受热变褐，逐渐散发咖啡香。</text>
+<text x="886" y="1703" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">烘到想要的程度后迅速冷却。</text>
+<g transform="translate(933 1775) rotate(24) scale(0.91)">
 <ellipse cx="0" cy="0" rx="33" ry="46" fill="#D6D6D6" stroke="#202020" stroke-width="3"/>
 <path d="M-2 -43C-22 -12 22 10 2 43" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="209" y="1871" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">浅烘</text>
-<g transform="translate(410 1784) rotate(24) scale(1.06)">
+<text x="933" y="1855" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">浅烘</text>
+<g transform="translate(1073 1775) rotate(24) scale(0.91)">
 <ellipse cx="0" cy="0" rx="33" ry="46" fill="#858585" stroke="#202020" stroke-width="3"/>
 <path d="M-2 -43C-22 -12 22 10 2 43" stroke="#202020" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="410" y="1871" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">中烘</text>
-<g transform="translate(611 1784) rotate(24) scale(1.06)">
+<text x="1073" y="1855" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">中烘</text>
+<g transform="translate(1213 1775) rotate(24) scale(0.91)">
 <ellipse cx="0" cy="0" rx="33" ry="46" fill="#202020" stroke="#202020" stroke-width="3"/>
 <path d="M-2 -43C-22 -12 22 10 2 43" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<text x="611" y="1871" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">深烘</text>
-<path d="M736 1589L736 1860" stroke="#D7D7D7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1213" y="1855" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">深烘</text>
 </g>
-<g id="06-grind" inkscape:groupmode="layer" inkscape:label="06-grind">
-<text x="786" y="1615" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0" fill="#535353">06</text>
-<text x="843" y="1615" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">研磨</text>
-<text x="786" y="1669" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">整豆磨成粉，能增大咖啡与水的接触面积。</text>
-<text x="786" y="1706" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">颗粒粗细会影响萃取。</text>
-<g transform="translate(900 1821) scale(.84)">
+<g id="grind" inkscape:groupmode="layer" inkscape:label="grind">
+<ellipse cx="351" cy="1617" rx="39" ry="39" fill="#202020" stroke="#FFFFFF" stroke-width="6"/>
+<text x="351" y="1628" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">06</text>
+<text x="346" y="1700" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">研磨</text>
+<text x="346" y="1747" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">磨成粉，增大与水的接触面积。</text>
+<text x="346" y="1782" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">手冲可以从中等研磨试起。</text>
+<g transform="translate(262 1867) scale(.84)">
 <path d="M-57 -17L-57 62Q0 74 57 62V-17Z" stroke="#202020" stroke-width="3" fill="#D7D7D7" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="-45" y="4" width="90" height="44" rx="4" fill="#FFFFFF" stroke="#202020" stroke-width="3"/>
 <ellipse cx="0" cy="25" rx="7" ry="7" fill="#202020" stroke="none" stroke-width="0"/>
@@ -451,129 +484,129 @@
 <path d="M0 -67V-85H72V-97" stroke="#202020" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <rect x="57" y="-114" width="30" height="20" rx="10" fill="#535353" stroke="#202020" stroke-width="3"/>
 </g>
-<ellipse cx="1188" cy="1774" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1178" cy="1760" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1205" cy="1788" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1100" cy="1807" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1149" cy="1780" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1228" cy="1808" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1180" cy="1767" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1228" cy="1787" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1271" cy="1806" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1207" cy="1764" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1196" cy="1758" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1151" cy="1782" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1182" cy="1779" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1178" cy="1809" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1264" cy="1801" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1236" cy="1799" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1162" cy="1797" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1197" cy="1770" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1178" cy="1767" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1117" cy="1801" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1156" cy="1788" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1133" cy="1804" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1190" cy="1776" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1186" cy="1799" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1188" cy="1757" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1257" cy="1808" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1153" cy="1783" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1246" cy="1791" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1224" cy="1792" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1141" cy="1800" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1249" cy="1790" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1141" cy="1788" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1203" cy="1798" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1149" cy="1801" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1172" cy="1770" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1224" cy="1783" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1209" cy="1779" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1240" cy="1799" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1184" cy="1758" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1182" cy="1780" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1198" cy="1792" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1216" cy="1787" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1213" cy="1770" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1245" cy="1797" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1213" cy="1803" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1210" cy="1788" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1193" cy="1772" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1162" cy="1794" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1210" cy="1804" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1170" cy="1779" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1151" cy="1804" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1152" cy="1787" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1161" cy="1798" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1259" cy="1805" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1183" cy="1799" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1243" cy="1802" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1201" cy="1767" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1186" cy="1763" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1194" cy="1768" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1208" cy="1780" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1197" cy="1794" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1221" cy="1775" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1145" cy="1804" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1189" cy="1786" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1181" cy="1778" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1227" cy="1782" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1143" cy="1791" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1182" cy="1776" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1220" cy="1791" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1150" cy="1804" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1262" cy="1803" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1237" cy="1786" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1246" cy="1791" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1218" cy="1775" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1110" cy="1809" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1213" cy="1798" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1221" cy="1789" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1245" cy="1801" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1155" cy="1807" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1143" cy="1799" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1168" cy="1795" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1241" cy="1810" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1248" cy="1799" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1138" cy="1787" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1181" cy="1779" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1174" cy="1800" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1226" cy="1780" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1140" cy="1791" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1159" cy="1774" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1156" cy="1782" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1194" cy="1793" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1135" cy="1795" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1250" cy="1803" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1248" cy="1796" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1155" cy="1806" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1173" cy="1791" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1199" cy="1771" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1154" cy="1788" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<ellipse cx="1160" cy="1795" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1207" cy="1790" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1174" cy="1763" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1199" cy="1785" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1148" cy="1790" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
-<ellipse cx="1173" cy="1793" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
-<ellipse cx="1200" cy="1807" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
-<path d="M1086 1818L1290 1818" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1190" y="1871" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">手冲可从中等研磨试起</text>
+<ellipse cx="528" cy="1866" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="518" cy="1852" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="545" cy="1881" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="440" cy="1900" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="489" cy="1872" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="568" cy="1901" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="520" cy="1859" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="568" cy="1880" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="611" cy="1899" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="547" cy="1856" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="536" cy="1850" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="491" cy="1875" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="522" cy="1872" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="518" cy="1902" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="604" cy="1893" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="576" cy="1892" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="502" cy="1890" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="537" cy="1862" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="518" cy="1859" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="457" cy="1893" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="496" cy="1880" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="473" cy="1897" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="530" cy="1869" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="526" cy="1892" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="528" cy="1849" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="597" cy="1901" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="493" cy="1876" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="586" cy="1883" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="564" cy="1884" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="481" cy="1893" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="589" cy="1882" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="481" cy="1880" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="543" cy="1890" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="489" cy="1894" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="512" cy="1862" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="564" cy="1875" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="549" cy="1871" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="580" cy="1891" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="524" cy="1850" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="522" cy="1872" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="538" cy="1885" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="556" cy="1879" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="553" cy="1863" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="585" cy="1889" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="553" cy="1895" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="550" cy="1881" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="533" cy="1864" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="502" cy="1887" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="550" cy="1897" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="510" cy="1871" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="491" cy="1896" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="492" cy="1879" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="501" cy="1890" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="599" cy="1897" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="523" cy="1892" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="583" cy="1895" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="541" cy="1860" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="526" cy="1856" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="534" cy="1861" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="548" cy="1872" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="537" cy="1887" rx="2" ry="2" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="561" cy="1867" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="485" cy="1897" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="529" cy="1879" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="521" cy="1870" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="567" cy="1874" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="483" cy="1884" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="522" cy="1868" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="560" cy="1884" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="490" cy="1897" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="602" cy="1895" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="577" cy="1878" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="586" cy="1883" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="558" cy="1867" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="450" cy="1902" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="553" cy="1891" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="561" cy="1882" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="585" cy="1894" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="495" cy="1900" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="483" cy="1892" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="508" cy="1888" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="581" cy="1903" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="588" cy="1892" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="478" cy="1880" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="521" cy="1871" rx="2" ry="2" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="514" cy="1892" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="566" cy="1872" rx="3" ry="3" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="480" cy="1883" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="499" cy="1866" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="496" cy="1874" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="534" cy="1886" rx="3" ry="3" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="475" cy="1888" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="590" cy="1895" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="588" cy="1889" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="495" cy="1899" rx="5" ry="5" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="513" cy="1884" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="539" cy="1863" rx="5" ry="5" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="494" cy="1880" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<ellipse cx="500" cy="1888" rx="3" ry="3" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="547" cy="1882" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="514" cy="1855" rx="2" ry="2" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="539" cy="1877" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="488" cy="1882" rx="4" ry="4" fill="#535353" stroke="none" stroke-width="0"/>
+<ellipse cx="513" cy="1886" rx="4" ry="4" fill="#909090" stroke="none" stroke-width="0"/>
+<ellipse cx="540" cy="1900" rx="5" ry="5" fill="#202020" stroke="none" stroke-width="0"/>
+<path d="M426 1911L634 1911" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<g id="07-brew" inkscape:groupmode="layer" inkscape:label="07-brew">
-<text x="112" y="1993" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="31" font-weight="700" text-anchor="start" letter-spacing="0" fill="#535353">07</text>
-<text x="169" y="1993" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">手冲</text>
-<text x="299" y="1993" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="37" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">水把风味带进杯里</text>
-<text x="204" y="2060" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">咖啡粉</text>
-<text x="204" y="2130" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">15 克</text>
-<text x="425" y="2060" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">粉水质量比</text>
-<text x="425" y="2130" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">1∶15</text>
-<text x="652" y="2060" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">总注水量</text>
-<text x="652" y="2130" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">225 克</text>
-<path d="M311 2040L311 2132" stroke="#D7D7D7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M540 2040L540 2132" stroke="#D7D7D7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="112" y="2197" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">热水流过粉层，滤纸留下咖啡渣，咖啡液落进杯中。</text>
-<text x="112" y="2236" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">示例中的 225 克指全部注水量，杯中液重通常更少。</text>
-<g transform="translate(1119 2080)">
+<g id="pour-over" inkscape:groupmode="layer" inkscape:label="pour-over">
+<ellipse cx="178" cy="1995" rx="39" ry="39" fill="#202020" stroke="#FFFFFF" stroke-width="6"/>
+<text x="178" y="2006" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#FFFFFF">07</text>
+<text x="240" y="2008" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">手冲</text>
+<text x="353" y="2008" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="38" font-weight="700" text-anchor="start" letter-spacing="0" fill="#202020">水把风味带进杯里</text>
+<text x="194" y="2072" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">咖啡粉</text>
+<text x="194" y="2142" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">15 克</text>
+<text x="435" y="2072" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">粉水质量比</text>
+<text x="435" y="2142" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">1∶15</text>
+<text x="680" y="2072" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#535353">总注水量</text>
+<text x="680" y="2142" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#202020">225 克</text>
+<path d="M307 2050L307 2145" stroke="#D7D7D7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M556 2050L556 2145" stroke="#D7D7D7" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="89" y="2200" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">热水流过粉层，滤纸留下咖啡渣，咖啡液落进杯中。</text>
+<text x="89" y="2239" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">示例中的 225 克指全部注水量，杯中液重通常更少。</text>
+<g transform="translate(1101 2107)">
 <path d="M-42 -120Q-11 -113 4 -86 Q17 -64 10 -48" stroke="#535353" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-100 -63L-33 19H33L100 -63Z" stroke="#202020" stroke-width="4" fill="#FFFFFF" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M-78 -50L-29 10H29L78 -50Z" stroke="#535353" stroke-width="2" fill="#D7D7D7" stroke-linecap="round" stroke-linejoin="round"/>
@@ -589,21 +622,33 @@
 <ellipse cx="0" cy="64" rx="75" ry="6" fill="#535353" stroke="none" stroke-width="0"/>
 <path d="M-103 137L103 137" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
-<path d="M1100 1974L1001 1974" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="1100" cy="1974" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="989" y="1982" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="end" letter-spacing="0" fill="#202020">注水</text>
-<path d="M1083 2049L969 2049" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="1083" cy="2049" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="957" y="2057" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="end" letter-spacing="0" fill="#202020">咖啡粉</text>
-<path d="M1166 2070L1265 2070" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="1166" cy="2070" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="1277" y="2078" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0" fill="#202020">滤纸</text>
-<path d="M1160 2146L1265 2146" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<ellipse cx="1160" cy="2146" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
-<text x="1277" y="2154" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0" fill="#202020">咖啡液</text>
+<path d="M1082 2001L983 2001" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1082" cy="2001" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="971" y="2009" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="end" letter-spacing="0" fill="#202020">注水</text>
+<path d="M1065 2076L951 2076" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1065" cy="2076" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="939" y="2084" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="end" letter-spacing="0" fill="#202020">咖啡粉</text>
+<path d="M1148 2097L1247 2097" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1148" cy="2097" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="1259" y="2105" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0" fill="#202020">滤纸</text>
+<path d="M1142 2173L1247 2173" stroke="#202020" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1142" cy="2173" rx="4" ry="4" fill="#202020" stroke="none" stroke-width="0"/>
+<text x="1259" y="2181" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0" fill="#202020">咖啡液</text>
+</g>
+<g id="guide" inkscape:groupmode="layer" inkscape:label="guide">
+<ellipse cx="737" cy="214" rx="17" ry="17" fill="#FFFFFF" stroke="#535353" stroke-width="2"/>
+<text x="737" y="222" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#535353">1</text>
+<text x="766" y="222" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="500" text-anchor="start" letter-spacing="0" fill="#535353">从树苗出发</text>
+<ellipse cx="1140" cy="856" rx="17" ry="17" fill="#FFFFFF" stroke="#535353" stroke-width="2"/>
+<text x="1140" y="864" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#535353">2</text>
+<text x="1169" y="864" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="500" text-anchor="start" letter-spacing="0" fill="#535353">比较三条路线</text>
+<ellipse cx="783" cy="1958" rx="17" ry="17" fill="#FFFFFF" stroke="#535353" stroke-width="2"/>
+<text x="783" y="1966" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#535353">3</text>
+<text x="812" y="1966" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="500" text-anchor="start" letter-spacing="0" fill="#535353">手冲入杯</text>
 </g>
 <g id="credits" inkscape:groupmode="layer" inkscape:label="credits">
-<text x="112" y="2325" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">工序示意，线长不表示耗时。选取三种常见处理法，省略分级、仓储与运输等环节。</text>
-<text x="112" y="2366" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">资料来源    美国国家咖啡协会（NCA） ·  联合国粮农组织（FAO） ·  Royal Coffee</text>
+<path d="M80 2280L1360 2280" stroke="#202020" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="2326" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">沿虚线顺读，三条实线分支任选其一。线长不表示耗时。图中省略分级、仓储与运输等环节。</text>
+<text x="80" y="2366" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="start" letter-spacing="0" fill="#535353">资料来源    美国国家咖啡协会（NCA） ·  联合国粮农组织（FAO） ·  Royal Coffee</text>
 <text x="1360" y="2366" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="end" letter-spacing="0" fill="#535353">2026.12     /     设计与整理 〔待署名〕</text>
 </g></svg>
