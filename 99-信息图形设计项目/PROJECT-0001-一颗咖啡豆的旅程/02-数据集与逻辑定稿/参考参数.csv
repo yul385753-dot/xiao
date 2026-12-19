@@ -14,3 +14,10 @@ P12,R03,示例咖啡粉质量,15,克,演示值,借用闷蒸举例中的粉量,S5
 P13,G03,分批选摘回访间隔,8,天,示例下限,NCA 所述分批选摘,S1,Selectively Picked,主图
 P14,G03,分批选摘回访间隔,10,天,示例上限,NCA 所述分批选摘,S1,Selectively Picked,主图
 P15,R03,闷蒸注水倍率,2,克水每克粉,演示值,闷蒸阶段用水计入总量,S5,Step-by-step guide,例算依据
+P16,G01,进入丰产期树龄,5,年,近似值,咖啡树生命周期参考,S2,The lifespan of a coffee tree,主图
+P17,G01,高产树龄,7,年,区间下限,咖啡树通常最高产的年龄范围,S2,The lifespan of a coffee tree,主图
+P18,G01,高产树龄,20,年,区间上限,咖啡树通常最高产的年龄范围,S2,The lifespan of a coffee tree,主图
+P19,G02,单籽圆豆约占比,5,百分比,近似值,按原文全球咖啡概述不推断具体批次,S2,peaberry,主图
+P20,G03,单株鲜果年产量,10,磅,年均示例,单株一年,S2,average coffee tree,主图
+P21,G03,单株生豆年产量,2,磅,年均示例,与鲜果为同一份产量的两种形态,S2,average coffee tree,主图
+P22,N01,整果干燥后含水率,11,百分比,示例值,日晒处理示例仅指整果,S3,Natural Process,主图

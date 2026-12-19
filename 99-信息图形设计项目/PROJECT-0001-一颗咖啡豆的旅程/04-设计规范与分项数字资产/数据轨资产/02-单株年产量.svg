@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="850" height="425" viewBox="0 0 850 425"><title>单株年产量</title>
+<defs>
+<radialGradient id="paper"><stop stop-color="#fffaf0"/><stop offset=".82" stop-color="#fbf5e7"/><stop offset="1" stop-color="#f6ecd7"/></radialGradient>
+<radialGradient id="seed" cx=".42" cy=".33"><stop stop-color="#d5d9a4"/><stop offset=".8" stop-color="#a9b577"/><stop offset="1" stop-color="#859454"/></radialGradient>
+<linearGradient id="segment" x2="0" y2="1"><stop stop-color="#eddfbd"/><stop offset=".42" stop-color="#f9efd9"/><stop offset="1" stop-color="#f1e4c6"/></linearGradient>
+<radialGradient id="pulp"><stop offset=".73" stop-color="#f7c96d"/><stop offset="1" stop-color="#e18848"/></radialGradient>
+<linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#e06636"/><stop offset=".5" stop-color="#ad2e1d"/><stop offset="1" stop-color="#762718"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="850" height="425" rx="0" fill="#fff8e7" stroke="none" stroke-width="0"/>
+<rect x="14" y="14" width="822" height="397" rx="0" fill="none" stroke="#d3b275" stroke-width="1.6"/>
+<g transform="translate(-940 -1250)">
+<text x="1044" y="1351" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="35" font-weight="700" text-anchor="start" letter-spacing="0" fill="#183e32">一棵树，一年能产多少？</text>
+<text x="1045" y="1426" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0" fill="#31271c">鲜果</text>
+<rect x="1130" y="1399" width="440" height="31" rx="0" fill="#a2321d" stroke="none" stroke-width="0"/>
+<text x="1589" y="1426" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0" fill="#a2321d">10 磅</text>
+<text x="1045" y="1497" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0" fill="#31271c">生豆</text>
+<rect x="1130" y="1470" width="88" height="31" rx="0" fill="#536733" stroke="none" stroke-width="0"/>
+<text x="1237" y="1497" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="0" fill="#536733">2 磅</text>
+<text x="1044" y="1552" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#45372a">NCA 单株年均示例，鲜果与生豆的质量比约为 5∶1。</text>
+<text x="1360" y="1616" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#725733">这是单株年均产量示例，实际产量会随品种和环境变化。</text>
+</g></svg>
