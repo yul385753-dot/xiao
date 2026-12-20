@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1660" height="480" viewBox="0 0 1660 480"><title>两种常见的咖啡</title>
+<defs>
+<radialGradient id="paper"><stop stop-color="#fffaf0"/><stop offset=".82" stop-color="#fbf5e7"/><stop offset="1" stop-color="#f6ecd7"/></radialGradient>
+<radialGradient id="seed" cx=".42" cy=".33"><stop stop-color="#d5d9a4"/><stop offset=".8" stop-color="#a9b577"/><stop offset="1" stop-color="#859454"/></radialGradient>
+<linearGradient id="segment" x2="0" y2="1"><stop stop-color="#eddfbd"/><stop offset=".42" stop-color="#f9efd9"/><stop offset="1" stop-color="#f1e4c6"/></linearGradient>
+<radialGradient id="pulp"><stop offset=".73" stop-color="#f7c96d"/><stop offset="1" stop-color="#e18848"/></radialGradient>
+<linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#e06636"/><stop offset=".5" stop-color="#ad2e1d"/><stop offset="1" stop-color="#762718"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1660" height="480" rx="0" fill="#fff8e7" stroke="none" stroke-width="0"/>
+<rect x="14" y="14" width="1632" height="452" rx="0" fill="none" stroke="#d3b275" stroke-width="1.6"/>
+<g transform="translate(-60 -1226)">
+<g id="02B 两大咖啡种" inkscape:groupmode="layer" inkscape:label="02B 两大咖啡种">
+<path d="M112 1269L1658 1269" stroke="#baa071" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M108 1269l4 5.12 4 -5.12 -4 -5.12Z" stroke="none" stroke-width="0" fill="#ad762e" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1654 1269l4 5.12 4 -5.12 -4 -5.12Z" stroke="none" stroke-width="0" fill="#ad762e" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="116" y="1340" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="44" font-weight="700" text-anchor="start" letter-spacing="0" fill="#183e32">两种常见的咖啡</text>
+<text x="527" y="1338" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="0" fill="#725733">全球产量占比（约）</text>
+<text x="1662" y="1337" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="end" letter-spacing="0" fill="#725733">NCA 引用国际咖啡组织（ICO）2026 年 8 月报告</text>
+<rect x="132" y="1377" width="855" height="80" rx="0" fill="#183e32" stroke="none" stroke-width="0"/>
+<rect x="987" y="1377" width="645" height="80" rx="0" fill="#a2321d" stroke="none" stroke-width="0"/>
+<text x="175" y="1429" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="34" font-weight="700" text-anchor="start" letter-spacing="0" fill="#fff8e7">阿拉比卡   Arabica</text>
+<text x="944" y="1435" font-family="Liberation Serif, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="end" letter-spacing="0" fill="#fff8e7">57%</text>
+<text x="1028" y="1429" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="34" font-weight="700" text-anchor="start" letter-spacing="0" fill="#fff8e7">罗布斯塔   Robusta</text>
+<text x="1594" y="1435" font-family="Liberation Serif, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="52" font-weight="700" text-anchor="end" letter-spacing="0" fill="#fff8e7">43%</text>
+<g transform="translate(218 1551) rotate(20) scale(1.13 1.5)">
+<ellipse cx="0" cy="0" rx="47" ry="57" fill="url(#seed)" stroke="#725733" stroke-width="2.1"/>
+<path d="M-20 -18q2 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 24q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22 -14q3 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 20q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24 -10q4 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 16q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-26 -6q5 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 12q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28 -2q6 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 8q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-30 2q7 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 4q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-32 6q8 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 0q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34 10q9 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 -4q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -19Q-28 -43 -9 -45" stroke="#eae1b3" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-4 -54C-25 -16 22 12 2 54Q18 40 7 9C-7 -21 -8 -36 -4 -54Z" stroke="#725733" stroke-width="2.4" fill="#e6c584" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g transform="translate(1069 1551) rotate(-24) scale(1.04 1.08)">
+<ellipse cx="0" cy="0" rx="47" ry="57" fill="url(#seed)" stroke="#725733" stroke-width="2.1"/>
+<path d="M-20 -18q2 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 24q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-22 -14q3 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20 20q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-24 -10q4 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 16q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-26 -6q5 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M24 12q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28 -2q6 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M26 8q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-30 2q7 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 4q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-32 6q8 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30 0q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-34 10q9 -13 11 -19" stroke="#879059" stroke-width="1.15" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 -4q4 -7 7 -16" stroke="#7b854d" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -19Q-28 -43 -9 -45" stroke="#eae1b3" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 -54Q-9 -5 0 54Q7 0 0 -54Z" stroke="#725733" stroke-width="2.4" fill="#e6c584" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text x="325" y="1529" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" fill="#183e32">豆形偏扁长，适宜在温和的高海拔地区生长。</text>
+<text x="326" y="1591" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="400" text-anchor="start" letter-spacing="0" fill="#45372a">咖啡因含量相对较低，植株较易受病害影响。</text>
+<text x="1168" y="1529" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" fill="#183e32">豆形较小而圆，适应较暖环境。</text>
+<text x="1139" y="1591" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="400" text-anchor="start" letter-spacing="0" fill="#45372a">豆中咖啡因比阿拉比卡多约 50%–60%。</text>
+<path d="M987 1484L987 1615" stroke="#baa071" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<text x="830" y="442" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#725733">产量条按全球产量占比绘制。咖啡因比较以豆为对象，每杯摄入量还取决于用粉量和冲煮方式。</text></svg>

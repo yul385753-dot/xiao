@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1660" height="419" viewBox="0 0 1660 419"><title>手冲总注水量速查</title>
+<defs>
+<radialGradient id="paper"><stop stop-color="#fffaf0"/><stop offset=".82" stop-color="#fbf5e7"/><stop offset="1" stop-color="#f6ecd7"/></radialGradient>
+<radialGradient id="seed" cx=".42" cy=".33"><stop stop-color="#d5d9a4"/><stop offset=".8" stop-color="#a9b577"/><stop offset="1" stop-color="#859454"/></radialGradient>
+<linearGradient id="segment" x2="0" y2="1"><stop stop-color="#eddfbd"/><stop offset=".42" stop-color="#f9efd9"/><stop offset="1" stop-color="#f1e4c6"/></linearGradient>
+<radialGradient id="pulp"><stop offset=".73" stop-color="#f7c96d"/><stop offset="1" stop-color="#e18848"/></radialGradient>
+<linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#e06636"/><stop offset=".5" stop-color="#ad2e1d"/><stop offset="1" stop-color="#762718"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1660" height="419" rx="0" fill="#fff8e7" stroke="none" stroke-width="0"/>
+<rect x="14" y="14" width="1632" height="391" rx="0" fill="none" stroke="#d3b275" stroke-width="1.6"/>
+<g transform="translate(-60 -3854)">
+<path d="M111 3896L1689 3896" stroke="#b39662" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="115" y="3988" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="42" font-weight="700" text-anchor="start" letter-spacing="0" fill="#183e32">换一份粉量，水怎么配？</text>
+<text x="117" y="4056" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#45372a">按 1∶15 冲煮，粉量乘以 15 即总注水量。</text>
+<text x="117" y="4098" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#45372a">右表的注水量均已包含闷蒸用水。</text>
+<text x="117" y="4156" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="400" text-anchor="start" letter-spacing="0" fill="#725733">例如，20 g 咖啡粉配 300 g 水。</text>
+<text x="836" y="3972" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#183e32">咖啡粉</text>
+<text x="1067" y="3972" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#183e32">1∶13</text>
+<rect x="1190" y="3929" width="216" height="252" rx="0" fill="#f0dfbd" stroke="none" stroke-width="0"/>
+<text x="1298" y="3972" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#183e32">1∶15</text>
+<text x="1529" y="3972" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#183e32">1∶16</text>
+<path d="M729 3996L1640 3996" stroke="#baa071" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="4039" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#183e32">12 g</text>
+<text x="1067" y="4039" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#183e32">156 g</text>
+<text x="1298" y="4039" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a2321d">180 g</text>
+<text x="1529" y="4039" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#183e32">192 g</text>
+<path d="M729 4057L1640 4057" stroke="#baa071" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="4100" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#183e32">15 g</text>
+<text x="1067" y="4100" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#183e32">195 g</text>
+<text x="1298" y="4100" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a2321d">225 g</text>
+<text x="1529" y="4100" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#183e32">240 g</text>
+<path d="M729 4118L1640 4118" stroke="#baa071" stroke-width="1.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="836" y="4161" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#183e32">20 g</text>
+<text x="1067" y="4161" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#183e32">260 g</text>
+<text x="1298" y="4161" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#a2321d">300 g</text>
+<text x="1529" y="4161" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="29" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#183e32">320 g</text>
+</g>
+<text x="830" y="378" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#725733">参考 NCA 手冲指南的粉水比范围。表中以质量计算，粉量 × 比例右端的数字 = 总注水量。</text></svg>

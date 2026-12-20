@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1660" height="360" viewBox="0 0 1660 360"><title>整果与带壳豆的干燥时长</title>
+<defs>
+<radialGradient id="paper"><stop stop-color="#fffaf0"/><stop offset=".82" stop-color="#fbf5e7"/><stop offset="1" stop-color="#f6ecd7"/></radialGradient>
+<radialGradient id="seed" cx=".42" cy=".33"><stop stop-color="#d5d9a4"/><stop offset=".8" stop-color="#a9b577"/><stop offset="1" stop-color="#859454"/></radialGradient>
+<linearGradient id="segment" x2="0" y2="1"><stop stop-color="#eddfbd"/><stop offset=".42" stop-color="#f9efd9"/><stop offset="1" stop-color="#f1e4c6"/></linearGradient>
+<radialGradient id="pulp"><stop offset=".73" stop-color="#f7c96d"/><stop offset="1" stop-color="#e18848"/></radialGradient>
+<linearGradient id="skin" x2=".8" y2="1"><stop stop-color="#e06636"/><stop offset=".5" stop-color="#ad2e1d"/><stop offset="1" stop-color="#762718"/></linearGradient>
+</defs>
+<rect x="0" y="0" width="1660" height="360" rx="0" fill="#163e32" stroke="none" stroke-width="0"/>
+<rect x="14" y="14" width="1632" height="332" rx="0" fill="none" stroke="#d3b275" stroke-width="1.6"/>
+<g transform="translate(-60 -2788)">
+<text x="129" y="2872" font-family="Noto Serif CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="43" font-weight="700" text-anchor="start" letter-spacing="0" fill="#f2cf89">晒干要等多久？</text>
+<text x="131" y="2929" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#fff8e7">FAO 老挝阿拉比卡手册示例，</text>
+<text x="131" y="2972" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#fff8e7">以豆内含水率约 12% 为目标。</text>
+<text x="131" y="3015" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="26" font-weight="400" text-anchor="start" letter-spacing="0" fill="#fff8e7">实际耗时受天气和晾晒条件影响。</text>
+<path d="M807 2840L807 3005" stroke="#668678" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="807" y="3043" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#e9debf">0</text>
+<path d="M972 2840L972 3005" stroke="#668678" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="972" y="3043" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#e9debf">5</text>
+<path d="M1137 2840L1137 3005" stroke="#668678" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1137" y="3043" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#e9debf">10</text>
+<path d="M1302 2840L1302 3005" stroke="#668678" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1302" y="3043" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#e9debf">15</text>
+<path d="M1467 2840L1467 3005" stroke="#668678" stroke-width="1.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1467" y="3043" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="27" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#e9debf">20</text>
+<text x="1520" y="3044" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0" fill="#e9debf">天数</text>
+<text x="761" y="2891" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" fill="#fff8e7">整果</text>
+<path d="M807 2881L1467 2881" stroke="#7d9c8d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1401 2881L1467 2881" stroke="#f2cf89" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1401" cy="2881" rx="10" ry="10" fill="#163e32" stroke="#f2cf89" stroke-width="4"/>
+<ellipse cx="1467" cy="2881" rx="10" ry="10" fill="#163e32" stroke="#f2cf89" stroke-width="4"/>
+<text x="1520" y="2891" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" fill="#f2cf89">18–20 天</text>
+<text x="761" y="2984" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="end" letter-spacing="0" fill="#fff8e7">带壳豆</text>
+<path d="M807 2974L1467 2974" stroke="#7d9c8d" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1104 2974L1137 2974" stroke="#f2cf89" stroke-width="10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="1104" cy="2974" rx="10" ry="10" fill="#163e32" stroke="#f2cf89" stroke-width="4"/>
+<ellipse cx="1137" cy="2974" rx="10" ry="10" fill="#163e32" stroke="#f2cf89" stroke-width="4"/>
+<text x="1520" y="2984" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="start" letter-spacing="0" fill="#f2cf89">9–10 天</text>
+</g>
+<text x="830" y="316" font-family="Noto Sans CJK SC, Source Han Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#e9debf">圆点标出示例区间的两端。这里只计算干燥阶段，发酵和清洗用时另计。资料见 FAO 手册第 6 章。</text></svg>
