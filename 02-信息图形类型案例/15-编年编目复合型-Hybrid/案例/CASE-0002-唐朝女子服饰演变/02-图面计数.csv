@@ -1,0 +1,5 @@
+region_id,metric,value,unit,method
+V03,motif_positions,8,格,两行各四格
+V04,period_labels,4,段,按四个分期标签计
+V05,large_outlines,5,组,只计并列的大衣装轮廓
+V06,numbered_entries,5,项,按可见序号一至五计
