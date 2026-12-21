@@ -1,0 +1,5 @@
+metric_id,value,unit
+top15,9693.2,USD billion
+tech3,2042.3,USD billion
+tech3_minus_ny,267.3,USD billion
+ny_over_dallas,1.782,ratio

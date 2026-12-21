@@ -1,0 +1,6 @@
+metric_id,subject,value,unit,source
+A1,New York,65,companies,caption
+A2,New York,12.5,percent,caption
+A3,McKesson,8,company_rank,caption
+A4,McKesson,214,USD billion,caption
+A5,Tech metros,2.04,USD trillion,caption
